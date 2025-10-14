@@ -64,7 +64,7 @@ git push                # push the new commit to the remote repo
 ```
 
 ## Before you start
-You will see a *lot* of similar loops on these problems. You may want to simply cut and copy code, and *ordinarily*, that's fine. But for this, we want to establish some muscle memory with `for` loops. So, for all the "from scratch" questions, please try to write each one out by hand.
+You will see a *lot* of similar loops on these problems. You may want to simply cut and copy code, and *ordinarily*, that's fine. But for this, we want to establish some muscle memory whit `for` loops. So, for all the "from scratch" questions, please try to write each one out by hand.
 
 `for` loops are used for a ton of algorithm challenges due to their dynamic nature. We want you to get so good at writing them it's literally boring.
 
